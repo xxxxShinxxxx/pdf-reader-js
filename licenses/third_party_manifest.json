@@ -1,0 +1,30 @@
+{
+  "schema": "PDFTEXT_THIRD_PARTY_LICENSES_1",
+  "components": [
+    {
+      "name": "core-js",
+      "version": "3.51.0",
+      "license": "MIT",
+      "source_url": "https://raw.githubusercontent.com/zloirock/core-js/v3.51.0/LICENSE",
+      "bundled_in": [
+        "legacy/build/pdf.min.mjs",
+        "legacy/build/pdf.worker.min.mjs"
+      ],
+      "path": "core-js-3.51.0/LICENSE",
+      "sha256": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8"
+    },
+    {
+      "name": "brotli",
+      "version": "bundled-with-pdfjs-6.5.438",
+      "license": "MIT",
+      "source_url": "https://raw.githubusercontent.com/mozilla/pdf.js/v6.5.438/external/brotli/LICENSE_BROTLI",
+      "bundled_in": [
+        "legacy/build/pdf.worker.min.mjs"
+      ],
+      "path": "brotli/LICENSE_BROTLI",
+      "sha256": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb",
+      "notice_path": "brotli/NOTICE.txt",
+      "notice_sha256": "192a8ef8abda29b039350d266468f1499d3e0f6647514990fe54e2e57e45e60c"
+    }
+  ]
+}
