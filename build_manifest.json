@@ -1,0 +1,63 @@
+{
+  "schema": "PDFTEXT_JS_COMMON_BUILD_1",
+  "commonCommit": "7da147a0bec9409502b0c674b78d34b0836940c4",
+  "commonTree": "81d89877a3112582e3fa3157ae34db3cb753d43b",
+  "editions": {
+    "modPdfReaderJS_ja.bas": {
+      "sha256": "102d4be51c992fec9edba1d8dc02238d2930de0238a5dfbf2619c53f65c5683e",
+      "bytes": 4948114
+    },
+    "modPdfReaderJS_en.bas": {
+      "sha256": "05d0913f3960c75575880a3f51c35a26ec993339e6fb0cf48bccd242752f7cc9",
+      "bytes": 4948412
+    }
+  },
+  "productVersion": "1.00",
+  "embeddedPayloadManifestSHA256": "615612686ea511e2e80ca476c99bad2e5c8fc8bbd448f6d7c056e52a335a5185",
+  "browserPayloads": {
+    "ja": {
+      "templateSHA256": "bc51712653c19452f667700bcb533ab68f24278f6e9d22bfe8a59a29648873a1",
+      "manifestSHA256": "615612686ea511e2e80ca476c99bad2e5c8fc8bbd448f6d7c056e52a335a5185"
+    },
+    "en": {
+      "templateSHA256": "824ee8dd1a1884bd1667a787aa47c0e14768509afffeafda40ce197942671a29",
+      "manifestSHA256": "e6e61bf1d53933155c90c12b023d9b6c4d109cabf9e9648daae2f3474b6262f7"
+    }
+  },
+  "engineVersion": "6.5.438",
+  "engineBuild": "legacy",
+  "engineFiles": {
+    "main": "legacy/build/pdf.min.mjs",
+    "worker": "legacy/build/pdf.worker.min.mjs"
+  },
+  "assets": 182,
+  "resourceBytes": 5078413,
+  "resourceSHA256": "a2129d1d67b07269013760d5ab51d7fa3ad101dd80f67ab5107d4ba5abdd695e",
+  "templateSHA256": "bc51712653c19452f667700bcb533ab68f24278f6e9d22bfe8a59a29648873a1",
+  "sourceFiles": {
+    "EmbeddedPayloadDeclarations.basfrag": "f32ab106a9bb195064a8529bef9d668ca746ad29649879bbe47437c451019075",
+    "EmbeddedPayloadFunctions.basfrag": "d086975339c50cb1c8771df6c25c613c7b47c69ffbff6b5ab9120bcd73b71437",
+    "LayoutOutput.basfrag": "aa6f1836bffdd7a0af7969161e32ca19f9d77781af3ef8113c881dc1e03261ea",
+    "LayoutProtocol.basfrag": "1a51bc3b9e39ba5f8ef0636eff8dc165ec9104fea146a66a62cd23a098574a7e",
+    "NativeDataDeclarations.basfrag": "029127b51add7fca138faf19833537258b258c89cd3f56bd8a0a0a95d4cd8e74",
+    "NativeDataFunctions.basfrag": "80c3ed570d19d5530ada750de8556a0615db6492418e27c82062acdd9c24969a",
+    "PDFTextReader_core.basfrag": "5613660891b51416d5b85a26c39cbaa5cd7d473040fdc2124536c5842de430c2",
+    "ReaderData.basfrag": "d773931c8eb2edb3f43da20f901969b923a41749a0644128ace14ec5fe82a81a",
+    "ReaderRun.basfrag": "2cdbb106c00d134a72535eea30f26129baabedc718ddeadcdb1b8ba68bbe66cd",
+    "UIADeclarations.basfrag": "61913f779b38b681a6271687f0840c2b381695a08f3f37ca5ed00a59ce7d6557",
+    "UIA_fragment.bas": "d3ce66743c031a7cbb8c0eb5dc1799b235bbcfd3820d6f38ecd4bb2499bfb353",
+    "WorkbookBootstrap.basfrag": "d151920374757b90e31bde526e2663ba16992c442c18158ea7f014c351b7d1ce",
+    "brotli-LICENSE_BROTLI.txt": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb",
+    "brotli-NOTICE.txt": "192a8ef8abda29b039350d266468f1499d3e0f6647514990fe54e2e57e45e60c",
+    "build_common.py": "df9c0b4ddf6752ae4cd7466d15128c59b067ffc7be64e7506a4530ccf7d0f967",
+    "build_embedded_payload.py": "4b48d316527dee0148e62d2c4f3ce7b19143cdcde239fd2d260e00c40924437f",
+    "build_inputs.py": "1299bdebe1ed6b8f0a0e1bd5712a9717712f5078a42e25cf73ec951e552fe6f7",
+    "build_resources.py": "c34d01a85d2fcce5ba0312d745efd7b1f457c37039a90f2508560eb883e703b4",
+    "core-js-3.51.0-LICENSE.txt": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8",
+    "en.json": "263c166d60b7d80863d3368d6398c58bc5f12690e26236245375de333c4e2f7a",
+    "layout-engine.js": "d151d92c2c57c5e6b53f79f2e45dbfd7d1ad81c9ba2d2d792bdb1270e485eba8",
+    "layout-wire.js": "361d3d27579fb207a0eaa46446fdfb52ab89fd87c49f8ffa997e8b1757c21ca1",
+    "reader-template.en.json": "7b36cab262079172393577e9ff49d0520eaa272dacaffb6d26d8e02c7e355bf1",
+    "reader-template.html": "2b9ba6a368a46a1be04dbd70880c57c5c0ec782b2e3f4c033478ece50ae120c9"
+  }
+}

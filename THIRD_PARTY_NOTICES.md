@@ -1,0 +1,9 @@
+# Third-party notices
+
+The [MIT License](LICENSE) applies to the PDF Reader JS VBA code. Embedded third-party components retain their respective copyrights and terms.
+
+- **Mozilla PDF.js 6.5.438, legacy build.** Its Apache License 2.0 text and the original licenses for its CMaps, ICC profiles, fonts and WebAssembly components are under [licenses/pdfjs-dist](licenses/pdfjs-dist). The [versioned PDF.js release](https://github.com/mozilla/pdf.js/releases/tag/v6.5.438) identifies the upstream release.
+- **core-js 3.51.0 and Brotli.** Their original [core-js license](licenses/core-js-3.51.0/LICENSE), [Brotli license](licenses/brotli/LICENSE_BROTLI) and [Brotli notice](licenses/brotli/NOTICE.txt) are included. The [component manifest](licenses/third_party_manifest.json) records their provenance.
+- **Liberation Sans 1.07.4.** The four standard fonts retain the GPL v2 terms and the Liberation font exception in [LICENSE_LIBERATION](licenses/pdfjs-dist/standard_fonts/LICENSE_LIBERATION). The [original source archive](licenses/liberation-source/fonts-liberation_1.07.4.orig.tar.gz) contains the font sources, build scripts and license texts. It was obtained from the [Debian package pool](https://deb.debian.org/debian/pool/main/f/fonts-liberation/) and checked against the [Debian source metadata](licenses/liberation-source/fonts-liberation_1.07.4-11.dsc). Mozilla identifies its bundled fonts as the unmodified upstream 1.07.4 release. [PDF.js standard-font provenance](https://raw.githubusercontent.com/mozilla/pdf.js/v6.5.438/external/standard_fonts/README.md)
+
+The BAS also includes the notices for the embedded assets. Where PDF data is returned, the JS-specific `LicenseText` entry contains that embedded text. Windows, Excel and Edge are runtime prerequisites supplied separately by Microsoft.

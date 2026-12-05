@@ -1,0 +1,7 @@
+# Preserve all distributed BAS and original notice bytes on checkout.
+/import_cp932/*.bas -text -diff
+/import_ascii/*.bas -text -diff
+/licenses/** -text
+/build_manifest.json -text
+*.md text eol=lf
+/SHA256SUMS.txt text eol=lf
